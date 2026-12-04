@@ -1,5 +1,11 @@
 [
   {
+    "price": 404.99,
+    "raw": "$404.99",
+    "selector": ".special-price",
+    "timestamp": "2026-12-04T10:32:31.383045"
+  },
+  {
     "price": 485.99,
     "raw": "$485.99",
     "selector": ".special-price",
@@ -172,11 +178,5 @@
     "raw": "$502.19",
     "selector": ".special-price",
     "timestamp": "2026-11-19T02:15:28.117496"
-  },
-  {
-    "price": 502.19,
-    "raw": "$502.19",
-    "selector": ".special-price",
-    "timestamp": "2026-11-18T18:42:04.610203"
   }
 ]
