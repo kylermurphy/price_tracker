@@ -3,6 +3,12 @@
     "price": 404.99,
     "raw": "$404.99",
     "selector": ".special-price",
+    "timestamp": "2026-12-14T01:37:11.720218"
+  },
+  {
+    "price": 404.99,
+    "raw": "$404.99",
+    "selector": ".special-price",
     "timestamp": "2026-12-13T09:00:30.990065"
   },
   {
@@ -172,11 +178,5 @@
     "raw": "$485.99",
     "selector": ".special-price",
     "timestamp": "2026-11-28T18:00:31.182133"
-  },
-  {
-    "price": 485.99,
-    "raw": "$485.99",
-    "selector": ".special-price",
-    "timestamp": "2026-11-28T03:05:08.681835"
   }
 ]
